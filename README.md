@@ -24,7 +24,7 @@ pip install instructor
 
 ## الكلمات اللي بتضيفها
 
-**689 عنصراً عربياً** (الدوال: 647، الثوابت: 42).
+**683 عنصراً عربياً** (الدوال: 647، الثوابت: 36).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -683,8 +683,6 @@ pip install instructor
 | `مدرب_باتش_موديلس_باتش_ستاتوس_كومبليتيد` | `instructor.batch.models.BatchStatus.COMPLETED` | ثابت |
 | `مدرب_باتش_موديلس_باتش_ستاتوس_منتهي` | `instructor.batch.models.BatchStatus.EXPIRED` | ثابت |
 | `مدرب_بروسيسينج_ريسبونس_TYPE_تشيكينج` | `instructor.processing.response.TYPE_CHECKING` | ثابت |
-| `مدرب_دسل_سيمبل_نوع_TYPE_تشيكينج` | `instructor.dsl.simple_type.TYPE_CHECKING` | ثابت |
-| `مدرب_دسل_يتيرابل_TYPE_تشيكينج` | `instructor.dsl.iterable.TYPE_CHECKING` | ثابت |
 | `مدرب_ف_2_بروفيديرس_انثروبيك_كلينت_TYPE_تشيكينج` | `instructor.v2.providers.anthropic.client.TYPE_CHECKING` | ثابت |
 | `مدرب_ف_2_بروفيديرس_انثروبيك_هاندليرس_TYPE_تشيكينج` | `instructor.v2.providers.anthropic.handlers.TYPE_CHECKING` | ثابت |
 | `مدرب_ف_2_بروفيديرس_بيدروك_كلينت_TYPE_تشيكينج` | `instructor.v2.providers.bedrock.client.TYPE_CHECKING` | ثابت |
@@ -697,12 +695,8 @@ pip install instructor
 | `مدرب_ف_2_بروفيديرس_كسي_كلينت_TYPE_تشيكينج` | `instructor.v2.providers.xai.client.TYPE_CHECKING` | ثابت |
 | `مدرب_ف_2_بروفيديرس_كسي_هاندليرس_TYPE_تشيكينج` | `instructor.v2.providers.xai.handlers.TYPE_CHECKING` | ثابت |
 | `مدرب_ف_2_بروفيديرس_كوهير_كلينت_TYPE_تشيكينج` | `instructor.v2.providers.cohere.client.TYPE_CHECKING` | ثابت |
-| `مدرب_ف_2_بروفيديرس_ميسترال_كلينت_TYPE_تشيكينج` | `instructor.v2.providers.mistral.client.TYPE_CHECKING` | ثابت |
-| `مدرب_ف_2_بروفيديرس_ميسترال_هاندليرس_TYPE_تشيكينج` | `instructor.v2.providers.mistral.handlers.TYPE_CHECKING` | ثابت |
 | `مدرب_ف_2_بروفيديرس_وبيني_هاندليرس_TYPE_تشيكينج` | `instructor.v2.providers.openai.handlers.TYPE_CHECKING` | ثابت |
 | `مدرب_ف_2_بروفيديرس_وريتير_كلينت_TYPE_تشيكينج` | `instructor.v2.providers.writer.client.TYPE_CHECKING` | ثابت |
-| `مدرب_ف_2_دسل_سيمبل_نوع_TYPE_تشيكينج` | `instructor.v2.dsl.simple_type.TYPE_CHECKING` | ثابت |
-| `مدرب_ف_2_دسل_يتيرابل_TYPE_تشيكينج` | `instructor.v2.dsl.iterable.TYPE_CHECKING` | ثابت |
 | `مدرب_ف_2_فاليداتيون_ASYNC_MODEL_فاليداتور_KEY` | `instructor.v2.validation.ASYNC_MODEL_VALIDATOR_KEY` | ثابت |
 | `مدرب_ف_2_فاليداتيون_ASYNC_فاليداتور_KEY` | `instructor.v2.validation.ASYNC_VALIDATOR_KEY` | ثابت |
 | `مدرب_ف_2_فاليداتيون_اسينك_فاليداتورس_ASYNC_MODEL_فاليداتور_KEY` | `instructor.v2.validation.async_validators.ASYNC_MODEL_VALIDATOR_KEY` | ثابت |
